@@ -1,0 +1,8 @@
+# Simulator answer key, regenerated locally by src/simulate.py
+private/
+
+# Python and Jupyter caches
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
